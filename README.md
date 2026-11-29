@@ -4,59 +4,62 @@ A self-hosted security monitoring environment built to explore Active Directory,
 
 **Status:** Decommissioned
 
-## Environment
+## Environment & Technology
 
-| Component | Purpose |
+| Technology | Purpose |
 |---|---|
 | Windows Server | Active Directory, DNS, DHCP |
 | Windows 11 | Domain-joined endpoint |
 | Ubuntu 22.04 | Linux endpoint |
 | Wazuh | SIEM and log management |
-| Security Onion | Network monitoring and IDS |
-| Kali Linux | Security testing |
+| Security Onion | Network monitoring and intrusion detection |
+| Kali Linux | Controlled security testing |
+| VirtualBox | Virtualisation and lab infrastructure |
+| Sysmon | Windows endpoint telemetry |
 
 ## Implementation
 
-- Built an isolated virtual network using VirtualBox.
+- Built an isolated multi-VM network using VirtualBox.
 - Deployed Active Directory, DNS, and DHCP.
-- Joined Windows endpoints to the domain.
-- Integrated Sysmon for endpoint telemetry.
-- Forwarded endpoint events to Wazuh.
+- Configured and joined Windows endpoints to the domain.
+- Integrated Sysmon for endpoint event collection.
+- Forwarded endpoint telemetry to Wazuh.
 - Configured Security Onion for network monitoring.
-- Simulated security activity and investigated generated alerts.
+- Generated controlled security events and investigated resulting alerts.
 
-## Lab Environment
+## Technical Challenges
 
-The environment consisted of multiple Windows and Linux virtual machines integrated with centralised security monitoring.
+- Resolved DNS issues affecting Active Directory authentication.
+- Investigated Kerberos authentication failures caused by VM clock drift.
+- Managed Elasticsearch memory consumption and virtual machine resource constraints.
+- Troubleshot virtualisation compatibility during migration to Apple Silicon.
 
-![Ubuntu Linux Environment](Ubuntu.PNG)
+The environment was eventually decommissioned due to hardware limitations and the resource requirements of running multiple monitoring systems simultaneously.
 
-## Security Testing & Investigation
+## Security Investigation
 
-Used Kali Linux to conduct controlled internal security testing, covering:
+Used Kali Linux for controlled internal security testing, exploring:
 
 - Network enumeration
-- Credential attacks
-- Privilege escalation
+- Credential security
+- Privilege escalation concepts
 - Lateral movement
-- Persistence techniques
+- Persistence mechanisms
 
-Investigated generated activity using endpoint telemetry and network monitoring alerts.
-
-## Troubleshooting
-
-Maintaining the environment presented several infrastructure challenges:
-
-- Elasticsearch memory consumption and resource constraints.
-- DNS configuration issues affecting Active Directory authentication.
-- VM clock drift causing Kerberos authentication failures.
-- High CPU and RAM utilisation across virtual machines.
-- Virtualisation compatibility issues during migration to Apple Silicon.
-
-The lab was eventually decommissioned due to hardware resource limitations and the difficulty of maintaining the full environment reliably.
+Investigated generated activity through endpoint telemetry and network monitoring alerts.
 
 ## Outcome
 
-Built and integrated a multi-system security monitoring environment combining Active Directory, Windows and Linux endpoints, endpoint telemetry, SIEM monitoring, and network detection.
+Successfully built and integrated an on-premises security monitoring environment combining Windows and Linux infrastructure, Active Directory, endpoint telemetry, SIEM, and network detection.
 
-The project provided practical experience with infrastructure deployment, log integration, security investigation, and troubleshooting across a self-hosted environment.
+**Key experience gained:** Infrastructure deployment, Windows domain administration, log integration, security monitoring, incident investigation, and troubleshooting.
+
+## Evidence
+
+![Ubuntu Linux Environment](Ubuntu.PNG)
+
+**Environment:** VirtualBox  
+**SIEM:** Wazuh  
+**Endpoint Telemetry:** Sysmon  
+**Network Monitoring:** Security Onion  
+**Project Status:** Decommissioned
