@@ -56,11 +56,11 @@ Successfully built and integrated an on-premises security monitoring environment
 
 ## Evidence
 
-![Ubuntu Linux Environment](Ubuntu.PNG)
+![Ubuntu Linux Environment](img/Ubuntu.PNG)
 
-![VirtualBox Environment](vbox.jpg)
+![VirtualBox Environment](img/vbox.jpg)
 
-![SIEM Tool Wazuh](wazuh.jpg)
+![SIEM Tool Wazuh](img/wazuh.jpg)
 
 **Endpoint Telemetry:** Sysmon  
 **Network Monitoring:** Security Onion  
