@@ -58,8 +58,10 @@ Successfully built and integrated an on-premises security monitoring environment
 
 ![Ubuntu Linux Environment](Ubuntu.PNG)
 
-**Environment:** VirtualBox  
-**SIEM:** Wazuh  
+![VirtualBox Environment](vbox.jpg)
+
+![SIEM Tool Wazuh](wazuh.jpg)
+
 **Endpoint Telemetry:** Sysmon  
 **Network Monitoring:** Security Onion  
 **Project Status:** Decommissioned
