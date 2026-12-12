@@ -10,7 +10,7 @@ A self-hosted security monitoring environment built to explore Active Directory,
 |---|---|
 | Windows Server | Active Directory, DNS, DHCP |
 | Windows 11 | Domain-joined endpoint |
-| Ubuntu 22.04 | Linux endpoint |
+| Ubuntu | Linux endpoint |
 | Wazuh | SIEM and log management |
 | Security Onion | Network monitoring and intrusion detection |
 | Kali Linux | Controlled security testing |
